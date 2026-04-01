@@ -59,8 +59,6 @@ function Navbar() {
     }
   }, [screenSize]);
 
-  console.log(user);
-
   return (
     <div className="flex justify-between p-2 md:mx-6 relative">
       <NavButton

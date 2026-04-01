@@ -1,4 +1,4 @@
-import jwt_decode from "jwt-decode";
+import { jwtDecode } from "jwt-decode";
 import { ThunkAction } from "redux-thunk";
 import {
   ActionCreateNewUser,
@@ -12,7 +12,7 @@ export const googleLogIn = (
   res: any
 ): ThunkAction<void, RootState, null, ActionGoogleLogIn> => {
   return async (dispatch) => {
-    const user: any = jwt_decode(res.credential);
+    const user: any = jwtDecode(res.credential);
     return dispatch({
       type: GOOGLE_LOGIN,
       payload: {
